@@ -1,0 +1,33 @@
+.master{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr ;
+    gap:2em;
+    display: flex;
+    
+}
+
+.item{
+    Padding: 2em;
+    text-align: center;
+    background-color: rgb(89, 5, 168);
+    color:aliceblue;
+    border-radius: 10%;
+    border: 20px;
+    font-size: 1.5rem;
+    align-self: stretch;
+}
+
+#two{
+    color: aqua;
+    background-size: cover;
+    background-position-x: center;
+    height: 1fr;
+    width: 1fr;
+    border-color: aqua;
+    border-end-end-radius: 5cqmax;
+    border-top-left-radius: 5cqmax;
+
+}
+
+
